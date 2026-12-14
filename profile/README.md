@@ -16,7 +16,7 @@
 
 ---
 
-兵庫県川西市で地域の“ささえ合い”の場をつくる [かわにしコミュニティラボ](https://lit.link/kawanishicomlab) と、その活動のなかで要るようになった道具を作っている開発者コミュニティ
+兵庫県川西市で地域の“ささえ合い”の場をつくる [かわにしコミュニティラボ](https://lit.link/kawanishicomlab)
 
 ## 参加
 
@@ -28,4 +28,3 @@ Issue と Pull Request はどのリポジトリでも歓迎します。
 
 - [lit.link](https://lit.link/kawanishicomlab)：かわにしコミュニティラボの事業一覧と問い合わせ先
 - [note](https://note.com/kawanishicom)：活動の記録
-- [magari.cc](https://magari.cc)：間借りやポップアップ、集まりのためのイベントカレンダー
