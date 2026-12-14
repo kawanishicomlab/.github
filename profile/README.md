@@ -1,25 +1,31 @@
-# 川西コミュニティラボ
+<p align="center">
+  <img src="https://github.com/kawanishicomlab.png?size=240" width="120" alt="川西コミュニティラボ">
+</p>
 
-**「地元かわにしを元気にする」を合言葉に、兵庫県川西市で小さな実験を重ねています。**
+<h1 align="center">川西コミュニティラボ</h1>
 
-2018 年に川西でカレー店をはじめてから続けてきた活動をまとめたのが、かわにしコミュニティラボです。いま力を入れているのは、地域の“ささえ合い”の場をつくること。
+<p align="center">
+  <strong>地元かわにしを元気にする。</strong>
+</p>
 
-## やっていること
+<p align="center">
+  <a href="https://lit.link/kawanishicomlab"><img alt="lit.link" src="https://img.shields.io/badge/lit.link-kawanishicomlab-F2C230?style=for-the-badge&labelColor=1A1A1A"></a>
+  <a href="https://note.com/kawanishicom"><img alt="note" src="https://img.shields.io/badge/note-kawanishicom-41C9B4?style=for-the-badge&labelColor=1A1A1A&logo=note&logoColor=41C9B4"></a>
+  <a href="https://magari.cc"><img alt="magari" src="https://img.shields.io/badge/%E2%97%B1-magari.cc-E8E4DA?style=for-the-badge&labelColor=1A1A1A"></a>
+</p>
 
-| | |
-|---|---|
-| **カレーのケプリ** | 川西能勢口駅のそばにある無添加スパイスカレーの店。地域のこども食堂でもあります |
-| **あわあわー（Our hour）** | 店をひらいて、誰でも無料で立ち寄れる時間をつくる居場所づくり |
-| **はじまりのまちプロジェクト** | 川西でなにかを始めたい人の場所探しや開業準備に、近所どうしとして伴走します |
-| **築古倶楽部** | 古い家を借りたり、買ったり、直したりしながら使っていく試み |
-| **とこのま** | 一時滞在のためのスペース |
+---
 
-それぞれの詳しい話と問い合わせ先は [lit.link/kawanishicomlab](https://lit.link/kawanishicomlab) と [note](https://note.com/kawanishicom) にあります。
+兵庫県川西市で地域の“ささえ合い”の場をつくる [かわにしコミュニティラボ](https://lit.link/kawanishicomlab) と、その活動のなかで要るようになった道具を作っている開発者コミュニティ
 
-## ここにあるもの
+## 参加
 
-活動のなかで要るようになった道具を、ソフトウェアとして置いています。
+Issue と Pull Request はどのリポジトリでも歓迎します。
 
-- [**magari**](https://github.com/kawanishicomlab/magari) — 間借りやポップアップ、集まりのためのイベントカレンダー（[magari.cc](https://magari.cc)）
-- [**coder-order**](https://github.com/kawanishicomlab/coder-order) — 卓の QR コードからスマホで注文する、飲食店向けのオーダーシステム
-- [**saizeriya-menus**](https://github.com/kawanishicomlab/saizeriya-menus) — サイゼリヤのメニュー一覧（非公式）。coder-order の動作確認に使えるデータセット
+こども食堂や居場所づくり、開業の相談、古い家の活用など、活動そのものに関わりたい場合は [lit.link](https://lit.link/kawanishicomlab) からそれぞれの窓口へどうぞ
+
+## 文献
+
+- [lit.link](https://lit.link/kawanishicomlab)：かわにしコミュニティラボの事業一覧と問い合わせ先
+- [note](https://note.com/kawanishicom)：活動の記録
+- [magari.cc](https://magari.cc)：間借りやポップアップ、集まりのためのイベントカレンダー
