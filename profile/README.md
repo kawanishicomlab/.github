@@ -11,7 +11,6 @@
 <p align="center">
   <a href="https://lit.link/kawanishicomlab"><img alt="lit.link" src="https://img.shields.io/badge/lit.link-kawanishicomlab-F2C230?style=for-the-badge&labelColor=1A1A1A"></a>
   <a href="https://note.com/kawanishicom"><img alt="note" src="https://img.shields.io/badge/note-kawanishicom-41C9B4?style=for-the-badge&labelColor=1A1A1A&logo=note&logoColor=41C9B4"></a>
-  <a href="https://magari.cc"><img alt="magari" src="https://img.shields.io/badge/%E2%97%B1-magari.cc-E8E4DA?style=for-the-badge&labelColor=1A1A1A"></a>
 </p>
 
 ---
